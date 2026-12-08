@@ -12,7 +12,7 @@ import logging
 import re
 from datetime import date, timedelta
 
-from selectolax.parser import HTMLParser, Node
+from selectolax.lexbor import LexborHTMLParser as HTMLParser, LexborNode as Node
 
 from ..models import RawCard
 from ..textutil import clean_apply_url, extract_job_id, normalize
