@@ -1,1 +1,1 @@
-2026-12-24 emails=20 cards=106 published=21 scored=21
+2026-12-25 emails=18 cards=96 published=14 scored=14
